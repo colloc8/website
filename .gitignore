@@ -16,6 +16,7 @@
 /web/modules/contrib
 /web/profiles/contrib
 /web/themes/contrib
+/web/a/
 
 # Files and directories for common development environments, loosely inherited from BLT Project
 # @see https://github.com/acquia/blt-project/blob/11.x/.gitignore
@@ -28,6 +29,8 @@
 ._*
 .Spotlight-V100
 .Trashes
+.agent/
+.agent/*
 
 # Windows
 Thumbs.db
@@ -123,4 +126,3 @@ prod_db.php
 /.env*
 /.editorconfig
 /.gitattributes
-
